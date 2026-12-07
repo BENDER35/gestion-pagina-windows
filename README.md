@@ -1,4 +1,9 @@
-# Gestor de Paginación Windows / Windows Page File Manager
+# Mirror Status
+- GitHub: https://github.com/BENDER35/script_win_archpag
+- GitLab: https://gitlab.com/BENDER_5000/script_win_archpag
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 [Español](#español) · [English](#english)
 
